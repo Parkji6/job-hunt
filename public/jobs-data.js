@@ -1,8 +1,8 @@
 window.JOBS_DATA = {
   "metadata": {
-    "last_updated": "2026-12-04T14:28:22.319Z",
-    "today": "2026-12-04",
-    "total_jobs": 32,
+    "last_updated": "2026-12-05T15:19:29.066Z",
+    "today": "2026-12-05",
+    "total_jobs": 36,
     "sources_used": [
       "Adzuna"
     ],
@@ -27,12 +27,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "Not specified",
       "posted_date": "2026-12-04",
-      "posted_display": "Today",
+      "posted_display": "1 day ago",
       "summary": "Head of Product - Central Europe Miejsce pracy: Warszawa Your responsibilities Define and lead the Central Europe SMB solutions strategy across Joint Venture partnerships, translating customer needs, market insights, competitive trends, and platform opportunities into a clear 3 to 5-year product vision that supports su…",
       "match_reason": "Product — Head | Score 90/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.pl/details/5989432735?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-04"
+      "fetch_date": "2026-12-05"
     },
     {
       "id": "adzuna_5985980072",
@@ -47,12 +47,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "Not specified",
       "posted_date": "2026-12-02",
-      "posted_display": "2 days ago",
+      "posted_display": "3 days ago",
       "summary": "Frustrated that your company still treats AI as an experiment? Tired of waiting weeks for sign-off on a campaign you know would work? At Arise, you won't wait. Arise is a globally active weight-loss app with over 10 million downloads and a 4.6 rating on the App Store. We're looking for a CMO who runs growth and monetiz…",
       "match_reason": "Growth — Head | Score 87/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.pl/details/5985980072?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-04"
+      "fetch_date": "2026-12-05"
     },
     {
       "id": "adzuna_5980062333",
@@ -67,12 +67,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "Not specified",
       "posted_date": "2026-11-26",
-      "posted_display": "8 days ago",
+      "posted_display": "9 days ago",
       "summary": "Chief Revenue & Performance Officer Miejsce pracy: Wrocław Recruitment for Our Client is an international organization focused on further business growth and operational performance. Your responsibilities overall responsibility for business performance, revenue growth and profitability improvement developing the organi…",
       "match_reason": "Revenue — C-Level | Score 85/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.pl/details/5980062333?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-04"
+      "fetch_date": "2026-12-05"
     },
     {
       "id": "adzuna_5982520170",
@@ -87,12 +87,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "56k – 56k",
       "posted_date": "2026-11-29",
-      "posted_display": "5 days ago",
+      "posted_display": "6 days ago",
       "summary": "Role: Chief Revenue Officer, or Sales Director with a clear path to CRO, depending on experience Reports to: Group COO Team: Executive Leadership Team (CEO, COO, CDO, Group Head of People) Location: UK, hybrid The role in brief Snap is reinventing itself as an agentic AI delivery partner: small AI engineering squads em…",
       "match_reason": "Revenue — C-Level | Score 85/100",
       "source": "Adzuna",
-      "link": "https://www.adzuna.co.uk/jobs/land/ad/5982520170?se=onEV3O7v8RGKxYgmmDyAZQ&utm_medium=api&utm_source=6b725f98&v=FB4C53484E4954D236492FC1317AB0721A84AA41",
-      "fetch_date": "2026-12-04"
+      "link": "https://www.adzuna.co.uk/jobs/land/ad/5982520170?se=sE7zKL_w8RGd66TepZIIPg&utm_medium=api&utm_source=6b725f98&v=FB4C53484E4954D236492FC1317AB0721A84AA41",
+      "fetch_date": "2026-12-05"
     },
     {
       "id": "adzuna_5983477098",
@@ -107,12 +107,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "Not specified",
       "posted_date": "2026-11-30",
-      "posted_display": "4 days ago",
+      "posted_display": "5 days ago",
       "summary": "Who we are We are a global wealth-tech company powering the next generation of trading. We deliver cutting-edge centralised trading solutions and robust B2B financial infrastructure. Our proprietary trading platform offers clients seamless access to stocks, ETFs, bonds, futures, options, swaps, funds, and currency pair…",
       "match_reason": "Product — Head | Score 85/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.pl/details/5983477098?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-04"
+      "fetch_date": "2026-12-05"
     },
     {
       "id": "adzuna_5988332178",
@@ -127,12 +127,32 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "Not specified",
       "posted_date": "2026-12-03",
-      "posted_display": "1 day ago",
+      "posted_display": "2 days ago",
       "summary": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Mobile App Head of Growth & Monetization based in Poland. We are looking for a results-driven growth leader to build and scale an AI-powered growth and monetization engine for a globally suc…",
       "match_reason": "Growth — Head | Score 85/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.pl/details/5988332178?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-04"
+      "fetch_date": "2026-12-05"
+    },
+    {
+      "id": "adzuna_5990296275",
+      "title": "Chief of Staff Poland",
+      "company": "Glovo",
+      "location": "Warszawa, mazowieckie",
+      "location_type": "On-site",
+      "tier": "tier-1",
+      "score": 85,
+      "function": "Operations",
+      "seniority": "C-Level",
+      "language": "English",
+      "salary": "Not specified",
+      "posted_date": "2026-12-05",
+      "posted_display": "1 day ago",
+      "summary": "Job Description Job Ref ID: JR0088282 YOUR MISSION Be the high-trust partner to Poland’s GM, owning the operating system that turns strategy into execution: cadences, reporting and decision-making rigor. Over the next 12–18 months, you’ll lead the cross-functional projects that don’t fit anywhere else, with a focus on …",
+      "match_reason": "Operations — C-Level | Score 85/100",
+      "source": "Adzuna",
+      "link": "https://www.adzuna.pl/details/5990296275?utm_medium=api&utm_source=6b725f98",
+      "fetch_date": "2026-12-05"
     },
     {
       "id": "adzuna_5978438975",
@@ -147,12 +167,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "Not specified",
       "posted_date": "2026-11-25",
-      "posted_display": "9 days ago",
+      "posted_display": "10 days ago",
       "summary": "About FairMoney FairMoney is building a digital financial platform for emerging markets. We started with digital consumer lending, and credit remains a core business. We serve different customer segments with secured and unsecured credit products that vary in loan size, tenor, pricing and risk profile. Nigeria is our l…",
       "match_reason": "Product — Head | Score 83/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.pl/details/5978438975?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-04"
+      "fetch_date": "2026-12-05"
     },
     {
       "id": "adzuna_5980985279",
@@ -167,12 +187,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "Not specified",
       "posted_date": "2026-11-27",
-      "posted_display": "7 days ago",
+      "posted_display": "8 days ago",
       "summary": "This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is looking for a Head of Product based in Poland. We are looking for a hands-on product leader to take ownership of an established, revenue-generating digital marketplace connecting content creators with t…",
       "match_reason": "Product — Head | Score 83/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.pl/details/5980985279?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-04"
+      "fetch_date": "2026-12-05"
     },
     {
       "id": "adzuna_5984960859",
@@ -187,12 +207,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "1200k – 1440k",
       "posted_date": "2026-12-01",
-      "posted_display": "3 days ago",
+      "posted_display": "4 days ago",
       "summary": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Head of Growth based in Poland. This is an exciting opportunity for an experienced growth leader to drive the full-funnel growth strategy of a high-growth B2B SaaS business. You will oversee…",
       "match_reason": "Growth — Head | Score 83/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.pl/details/5984960859?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-04"
+      "fetch_date": "2026-12-05"
     },
     {
       "id": "adzuna_5979089927",
@@ -207,12 +227,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "Not specified",
       "posted_date": "2026-11-26",
-      "posted_display": "8 days ago",
+      "posted_display": "9 days ago",
       "summary": "Position Overview We are seeking a Chief Operating Officer (COO) for overseeing the day-to-day administrative and operational functions of the business. Reporting directly to the CEO, the COO ensures the company executes its strategy efficiently, drives operational scalability, and maintains a high-performance culture …",
       "match_reason": "Operations — C-Level | Score 83/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.pl/details/5979089927?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-04"
+      "fetch_date": "2026-12-05"
     },
     {
       "id": "adzuna_5981003215",
@@ -227,12 +247,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "Not specified",
       "posted_date": "2026-11-27",
-      "posted_display": "7 days ago",
+      "posted_display": "8 days ago",
       "summary": "Are you a dynamic sales leader ready to drive growth and make an impact? Lead and develop our EU Business Development (BD) team to drive regional growth, elevate deal quality, and sharpen our position with small and mid-size biopharma. Partner with operations to ensure smooth delivery from award to activation. We’re se…",
       "match_reason": "Revenue — VP | Score 80/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.pl/details/5981003215?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-04"
+      "fetch_date": "2026-12-05"
     },
     {
       "id": "adzuna_5979908737",
@@ -247,32 +267,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "Not specified",
       "posted_date": "2026-11-26",
-      "posted_display": "8 days ago",
+      "posted_display": "9 days ago",
       "summary": "Marketing & eCommerce Director Location: Warsaw / Hybrid Company & Role Overview Our Client is a well-established Polish private equity-backed company, holding a leading position in its sector and pursuing ambitious international expansion plans within the Consumer Goods industry. With a strong market position, an esta…",
       "match_reason": "Ecommerce — Director | Score 80/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.pl/details/5979908737?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-04"
-    },
-    {
-      "id": "adzuna_5988451046",
-      "title": "Salesforce Product Director",
-      "company": "Vitality Corporate Services Limited",
-      "location": "UK",
-      "location_type": "Hybrid",
-      "tier": "tier-2",
-      "score": 78,
-      "function": "Product",
-      "seniority": "Director",
-      "language": "English",
-      "salary": "70k – 70k",
-      "posted_date": "2026-12-03",
-      "posted_display": "1 day ago",
-      "summary": "About The Role Team – UK Member Claims & Plan Servicing Product Working Pattern - Hybrid – 2 days per week in the Vitality Bournemouth, London or Stockport Office. Full-time hours apply. We are happy to discuss flexible working! Top 3 skills needed for this role: Proven enterprise Salesforce leadership Extensive produc…",
-      "match_reason": "Product — Director | Score 78/100",
-      "source": "Adzuna",
-      "link": "https://www.adzuna.co.uk/jobs/land/ad/5988451046?se=TPEv4-7v8RGKxYgmmDyAZQ&utm_medium=api&utm_source=6b725f98&v=A7F01461CB1E8D6E7BC9E153ABF2A74AC7C143E5",
-      "fetch_date": "2026-12-04"
+      "fetch_date": "2026-12-05"
     },
     {
       "id": "adzuna_5978834851",
@@ -287,12 +287,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "Not specified",
       "posted_date": "2026-11-25",
-      "posted_display": "9 days ago",
+      "posted_display": "10 days ago",
       "summary": "Head of Product Mobility&Home for Eastern Europ Miejsce pracy: Warszawa Your responsibilities We are looking for an experienced product leader to take regional responsibility for our Mobility & Home product area across Eastern Europe. Reporting to the Chief Insurance & Product Officer Eastern Europe, you will lead a mu…",
       "match_reason": "Product — Head | Score 77/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.pl/details/5978834851?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-04"
+      "fetch_date": "2026-12-05"
     },
     {
       "id": "adzuna_5982700971",
@@ -307,12 +307,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "69k – 69k",
       "posted_date": "2026-11-29",
-      "posted_display": "5 days ago",
+      "posted_display": "6 days ago",
       "summary": "Remote position reporting to Managing Director, leading a team of 4 to implement AI solutions. What you will do Turn AI and tools into scaling levers for all departments Design and deploy tools, agents and automations that run operationally Audit ongoing projects and evolve the data stack Support critical processes in …",
       "match_reason": "Operations — VP | Score 77/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.co.uk/jobs/details/5982700971?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-04"
+      "fetch_date": "2026-12-05"
     },
     {
       "id": "adzuna_5979907879",
@@ -327,12 +327,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "Not specified",
       "posted_date": "2026-11-26",
-      "posted_display": "8 days ago",
+      "posted_display": "9 days ago",
       "summary": "This posting is for hourly paid logistics employees to apply through. Growth Enablement Product Director About the role Growth Enablement (formerly Customer Growth) is one of three product areas in Ecommerce, alongside Merchandising and Ordering. Merchandising and Ordering are organised around customer journeys. Growth…",
       "match_reason": "Product — Director | Score 76/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.pl/details/5979907879?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-04"
+      "fetch_date": "2026-12-05"
     },
     {
       "id": "adzuna_5980987231",
@@ -347,12 +347,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "2051k – 3373k",
       "posted_date": "2026-11-27",
-      "posted_display": "7 days ago",
+      "posted_display": "8 days ago",
       "summary": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Head of Procurement based in Poland. The Head of Procurement will lead and develop the procurement function within a fast-growing, globally distributed technology organisation. Reporting dir…",
       "match_reason": "Growth — Head | Score 75/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.pl/details/5980987231?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-04"
+      "fetch_date": "2026-12-05"
     },
     {
       "id": "adzuna_5979502144",
@@ -367,12 +367,32 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "Not specified",
       "posted_date": "2026-11-26",
-      "posted_display": "8 days ago",
+      "posted_display": "9 days ago",
       "summary": "What you will do: Own web revenue performance across the unit and set the direction for how the team moves these numbers Audit current web growth processes and build the strategy from there Lead the shift to web-to-web as the primary growth format — scaling what works and fixing what doesn't Lead, mentor, and develop a…",
       "match_reason": "Growth — Head | Score 75/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.pl/details/5979502144?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-04"
+      "fetch_date": "2026-12-05"
+    },
+    {
+      "id": "adzuna_5990950540",
+      "title": "Regional Chief Operating Officer",
+      "company": "NHS England",
+      "location": "Pride Park, Derby",
+      "location_type": "Hybrid",
+      "tier": "tier-2",
+      "score": 75,
+      "function": "Operations",
+      "seniority": "C-Level",
+      "language": "English",
+      "salary": "131k – 131k",
+      "posted_date": "2026-12-05",
+      "posted_display": "Today",
+      "summary": "Our Organisation We share the core values set out in the NHS Constitution , which all colleagues are expected to demonstrate. We support you to work in a way that is best for the NHS, our patients and you and your colleagues. Talk to us about how we might be able to accommodate a flexible working arrangement, whether t…",
+      "match_reason": "Operations — C-Level | Score 75/100",
+      "source": "Adzuna",
+      "link": "https://www.adzuna.co.uk/jobs/details/5990950540?utm_medium=api&utm_source=6b725f98",
+      "fetch_date": "2026-12-05"
     },
     {
       "id": "adzuna_5983622008",
@@ -387,12 +407,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "Not specified",
       "posted_date": "2026-11-30",
-      "posted_display": "4 days ago",
+      "posted_display": "5 days ago",
       "summary": "What are you working on? At what stage of the project(s)? More than 8 years on the market Platforms: Browser We’re looking for a Head of Product to lead product team and own the product end to end — from vision and strategy to the metrics it moves. You’ll work closely with the CPO and C-level, lead a team of PMs, and r…",
       "match_reason": "Product — Head | Score 73/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.pl/details/5983622008?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-04"
+      "fetch_date": "2026-12-05"
     },
     {
       "id": "adzuna_5985990852",
@@ -407,12 +427,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "90k – 90k",
       "posted_date": "2026-12-02",
-      "posted_display": "2 days ago",
+      "posted_display": "3 days ago",
       "summary": "Job Description VP Finance – Product Cost Full Time – Hybrid Derby Why join Rolls-Royce ? At Rolls-Royce we are proud to be a business that has truly helped to shape the modern world and are committed to always being a force for progress; powering, protecting and connecting people everywhere. By joining Rolls-Royce, yo…",
       "match_reason": "Product — VP | Score 72/100",
       "source": "Adzuna",
-      "link": "https://www.adzuna.co.uk/jobs/land/ad/5985990852?se=hAU64u7v8RGSV55LW_dzIQ&utm_medium=api&utm_source=6b725f98&v=A43FA22927E32971FEF6C91F111EE25D008CE5A5",
-      "fetch_date": "2026-12-04"
+      "link": "https://www.adzuna.co.uk/jobs/land/ad/5985990852?se=3MWFL7_w8RGIcuhQ5mYYug&utm_medium=api&utm_source=6b725f98&v=A43FA22927E32971FEF6C91F111EE25D008CE5A5",
+      "fetch_date": "2026-12-05"
     },
     {
       "id": "adzuna_5985986838",
@@ -427,32 +447,72 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "89k – 89k",
       "posted_date": "2026-12-02",
-      "posted_display": "2 days ago",
+      "posted_display": "3 days ago",
       "summary": "Job Description VP Finance – Product Cost Full Time – Hybrid Derby An exciting opportunity has arisen for a VP Finance – Product Cost to join the Manufacturing Operations Team in Derby. This is a key role within the Manufacturing Operations Finance team, leading the Product cost team and is accountable for providing a …",
       "match_reason": "Product — VP | Score 72/100",
       "source": "Adzuna",
-      "link": "https://www.adzuna.co.uk/jobs/land/ad/5985986838?se=hAU64u7v8RGSV55LW_dzIQ&utm_medium=api&utm_source=6b725f98&v=6B637D43190DBE66616E6A2591941047DF22BDA8",
-      "fetch_date": "2026-12-04"
+      "link": "https://www.adzuna.co.uk/jobs/land/ad/5985986838?se=3MWFL7_w8RGIcuhQ5mYYug&utm_medium=api&utm_source=6b725f98&v=6B637D43190DBE66616E6A2591941047DF22BDA8",
+      "fetch_date": "2026-12-05"
     },
     {
-      "id": "adzuna_5988477010",
-      "title": "Land Acquisition Director",
-      "company": "GH Engage Limited",
-      "location": "UK",
+      "id": "adzuna_5990057056",
+      "title": "Client Operations Support VP",
+      "company": "Pontoon",
+      "location": "Manchester, Greater Manchester",
       "location_type": "Hybrid",
       "tier": "tier-2",
-      "score": 70,
-      "function": "Growth",
-      "seniority": "Director",
+      "score": 72,
+      "function": "Operations",
+      "seniority": "VP",
       "language": "English",
-      "salary": "150k – 180k",
-      "posted_date": "2026-12-03",
+      "salary": "44k – 45k",
+      "posted_date": "2026-12-04",
       "posted_display": "1 day ago",
-      "summary": "Land Acquisition Director - Data Centres London (Hybrid) | Flexible Salary | Up to 30% Bonus | Europe & APAC An excellent opportunity has arisen for an experienced Land Acquisition Director to join a leading international data centre operator in London as it expands its footprint across Europe and APAC . Working at the…",
-      "match_reason": "Growth — Director | Score 70/100",
+      "summary": "Client Operations Support VP 12 Month Contract Manchester Hybrid Working Pontoon is an employment consultancy. We put expertise, energy, and enthusiasm into improving everyone's chance of being part of the workplace. We respect and appreciate people of all ethnicities, generations, religious beliefs, sexual orientation…",
+      "match_reason": "Operations — VP | Score 72/100",
       "source": "Adzuna",
-      "link": "https://www.adzuna.co.uk/jobs/details/5988477010?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-04"
+      "link": "https://www.adzuna.co.uk/jobs/details/5990057056?utm_medium=api&utm_source=6b725f98",
+      "fetch_date": "2026-12-05"
+    },
+    {
+      "id": "adzuna_5989867493",
+      "title": "Client Operations Support VP",
+      "company": "Pontoon",
+      "location": "Rusholme, Manchester",
+      "location_type": "Hybrid",
+      "tier": "tier-2",
+      "score": 72,
+      "function": "Operations",
+      "seniority": "VP",
+      "language": "English",
+      "salary": "44k – 45k",
+      "posted_date": "2026-12-04",
+      "posted_display": "1 day ago",
+      "summary": "Client Operations Support VP 12 Month Contract Manchester Hybrid Working Pontoon is an employment consultancy. We put expertise, energy, and enthusiasm into improving everyone's chance of being part of the workplace. We respect and appreciate people of all ethnicities, generations, religious beliefs, sexual orientation…",
+      "match_reason": "Operations — VP | Score 72/100",
+      "source": "Adzuna",
+      "link": "https://www.adzuna.co.uk/jobs/land/ad/5989867493?se=BMaBOL_w8RGd1eR7L6ukCA&utm_medium=api&utm_source=6b725f98&v=E02F1FFB459D6B9B17DE7B47DCB5CFA298A5E41A",
+      "fetch_date": "2026-12-05"
+    },
+    {
+      "id": "adzuna_5991245901",
+      "title": "Head of Product Marketing",
+      "company": "Cordial",
+      "location": "UK",
+      "location_type": "Remote",
+      "tier": "tier-3",
+      "score": 70,
+      "function": "Product",
+      "seniority": "Head",
+      "language": "English",
+      "salary": "165k – 185k",
+      "posted_date": "2026-12-05",
+      "posted_display": "Today",
+      "summary": "Remote position with flexible hours, working between Product, Sales, Client Success, and Marketing. What you will do Run competitive intel and win/loss analysis to sharpen positioning Build interactive demos for web and live deals Turn customer outcomes into quantified proof Make technical products accessible to market…",
+      "match_reason": "Product — Head | Score 70/100",
+      "source": "Adzuna",
+      "link": "https://www.adzuna.co.uk/jobs/details/5991245901?utm_medium=api&utm_source=6b725f98",
+      "fetch_date": "2026-12-05"
     },
     {
       "id": "adzuna_5984929879",
@@ -467,32 +527,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "44k – 44k",
       "posted_date": "2026-12-01",
-      "posted_display": "3 days ago",
+      "posted_display": "4 days ago",
       "summary": "Role snapshot We're hiring a Head of Digital & Growth to lead how we use data, technology, websites and paid media to sell more tickets and grow our audiences. Job title Head of Digital & Growth Company Live Republic Ltd Location Remote (UK) Contract Full-time, permanent Salary Competitive, dependent on experience Repo…",
       "match_reason": "CRM — Head | Score 70/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.co.uk/jobs/details/5984929879?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-04"
-    },
-    {
-      "id": "adzuna_5989675267",
-      "title": "Travel Sales Director",
-      "company": "Antella Travel Recruitment",
-      "location": "Claremont Park, Esher",
-      "location_type": "Hybrid",
-      "tier": "tier-2",
-      "score": 68,
-      "function": "Revenue",
-      "seniority": "Director",
-      "language": "English",
-      "salary": "65k – 90k",
-      "posted_date": "2026-12-04",
-      "posted_display": "Today",
-      "summary": "Travel Sales Director Base Salary from £65,000 to £75,000 Bonuses OTE £90,000 Hybrid - South West London Our client is an established, award-winning specialist tour operator with an excellent reputation for delivering tailor-made holidays and exceptional customer experiences. Following continued growth and ambitious pl…",
-      "match_reason": "Revenue — Director | Score 68/100",
-      "source": "Adzuna",
-      "link": "https://www.adzuna.co.uk/jobs/details/5989675267?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-04"
+      "fetch_date": "2026-12-05"
     },
     {
       "id": "adzuna_5982523034",
@@ -507,12 +547,52 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "77k – 77k",
       "posted_date": "2026-11-29",
-      "posted_display": "5 days ago",
+      "posted_display": "6 days ago",
       "summary": "Director, Proposition & Growth - Major Partner Ocado Solutions | Partner Growth | Hatfield | Hybrid About the role The Director, Proposition & Growth is a dedicated senior growth leader for one of the largest partners in the Ocado portfolio, an online grocery business of more than £3 billion sales. The role exists to t…",
       "match_reason": "Growth — Director | Score 68/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.co.uk/jobs/details/5982523034?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-04"
+      "fetch_date": "2026-12-05"
+    },
+    {
+      "id": "adzuna_5989866999",
+      "title": "Interim IT Director",
+      "company": "Dovetail Recruitment Ltd",
+      "location": "Bournemouth, Dorset",
+      "location_type": "Hybrid",
+      "tier": "tier-2",
+      "score": 68,
+      "function": "Operations",
+      "seniority": "Director",
+      "language": "English",
+      "salary": "62k – 62k",
+      "posted_date": "2026-12-04",
+      "posted_display": "1 day ago",
+      "summary": "Interim IT Director Job in Bournemouth Location: Bournemouth Salary: £62,000 per annum (some flexibility) Contract: Interim / Fixed term 18 – 24 months Working Pattern: Full-time, with 4 days per week considered Hours: 37 hours per week Working Arrangement: Flexible hybrid working, typically 2–3 days split between site…",
+      "match_reason": "Operations — Director | Score 68/100",
+      "source": "Adzuna",
+      "link": "https://www.adzuna.co.uk/jobs/land/ad/5989866999?se=erN0N7_w8RGIcuhQ5mYYug&utm_medium=api&utm_source=6b725f98&v=AA0707BCBEC462214BE4CD6251B387D4E1A3DD60",
+      "fetch_date": "2026-12-05"
+    },
+    {
+      "id": "adzuna_5989753996",
+      "title": "Interim IT Director",
+      "company": "Dovetail Recruitment Ltd",
+      "location": "Parkstone, Poole",
+      "location_type": "Hybrid",
+      "tier": "tier-2",
+      "score": 68,
+      "function": "Operations",
+      "seniority": "Director",
+      "language": "English",
+      "salary": "62k – 62k",
+      "posted_date": "2026-12-04",
+      "posted_display": "1 day ago",
+      "summary": "Interim IT Director Job in Bournemouth * Location: Bournemouth * Salary: £62,000 per annum (some flexibility) * Contract: Interim / Fixed term 18 – 24 months * Working Pattern: Full-time, with 4 days per week considered * Hours: 37 hours per week * Working Arrangement: Flexible hybrid working, typically 2–3 days split …",
+      "match_reason": "Operations — Director | Score 68/100",
+      "source": "Adzuna",
+      "link": "https://www.adzuna.co.uk/jobs/land/ad/5989753996?se=erN0N7_w8RGIcuhQ5mYYug&utm_medium=api&utm_source=6b725f98&v=3A5C191A8E8A0BB830856EEF03AE0E2F28064793",
+      "fetch_date": "2026-12-05"
     },
     {
       "id": "adzuna_5978552784",
@@ -527,32 +607,32 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "73k – 73k",
       "posted_date": "2026-11-25",
-      "posted_display": "9 days ago",
+      "posted_display": "10 days ago",
       "summary": "Remote position with flexible hours on a team of professionals. You&x27;ll develop business relationships and handle mortgage loan processing. What you will do Source mortgage leads and build relationships with real estate agents Analyze loan markets and develop referral networks Process loan applications and analyze a…",
       "match_reason": "Revenue — VP | Score 67/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.co.uk/jobs/details/5978552784?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-04"
+      "fetch_date": "2026-12-05"
     },
     {
-      "id": "adzuna_5988473222",
-      "title": "Head of Finance",
-      "company": "Altum Consulting",
-      "location": "London, UK",
+      "id": "adzuna_5989863247",
+      "title": "Head of Product Development",
+      "company": "Hawk 3 Talent Solutions",
+      "location": "Stoke-On-Trent, Staffordshire",
       "location_type": "Hybrid",
       "tier": "tier-2",
       "score": 67,
-      "function": "Growth",
+      "function": "Product",
       "seniority": "Head",
       "language": "English",
-      "salary": "70k – 85k",
-      "posted_date": "2026-12-03",
+      "salary": "75k – 100k",
+      "posted_date": "2026-12-04",
       "posted_display": "1 day ago",
-      "summary": "Head of Finance | Central London | Hybrid Working | International, High-Growth Business Are you a commercially minded Chartered Accountant looking for an opportunity to play a key role in shaping and growing an ambitious international business? Our client is a boutique, fast-growth international sales business headquar…",
-      "match_reason": "Growth — Head | Score 67/100",
+      "summary": "Head of Product Development - Hardware & Firmware Stoke-on-Trent (ST1), Staffordshire £75,000 - £100,000 per annum Full Time | Hybrid Working Available The Opportunity An exciting opportunity has arisen for an experienced and commercially focused Head of Product Development - Hardware & Firmware to join a globally reco…",
+      "match_reason": "Product — Head | Score 67/100",
       "source": "Adzuna",
-      "link": "https://www.adzuna.co.uk/jobs/details/5988473222?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-04"
+      "link": "https://www.adzuna.co.uk/jobs/land/ad/5989863247?se=XvwBMr_w8RGeBt23hAuzJg&utm_medium=api&utm_source=6b725f98&v=C8F5A42A7B826CDC49A9ACDA78A15BCDE2718F67",
+      "fetch_date": "2026-12-05"
     },
     {
       "id": "adzuna_5989606750",
@@ -567,12 +647,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "58k – 58k",
       "posted_date": "2026-12-04",
-      "posted_display": "Today",
+      "posted_display": "1 day ago",
       "summary": "Role : Head of People (Supply Chain) Department : People & Culture Location : Nuneaton Factory, Hybrid, minimum 3 days a week in the office Reports to : People & Culture Director At PROPER SNACKS, we’re here to improve snacking. Home to PROPER and Eat Real, we’re the fastest-growing snacking business in Europe, creatin…",
       "match_reason": "Operations — Head | Score 67/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.co.uk/jobs/details/5989606750?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-04"
+      "fetch_date": "2026-12-05"
     },
     {
       "id": "adzuna_5987005114",
@@ -587,12 +667,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "48k – 48k",
       "posted_date": "2026-12-03",
-      "posted_display": "2 days ago",
+      "posted_display": "3 days ago",
       "summary": "Location: London Bridge / Elstree (Hybrid – 3 days in office) Salary: £90,000 Discretionary Annual Bonus About Medik8 Medik8 is transforming the skincare industry with science-backed technology and clinically proven formulas. Operating with low egos and high standards, our mission is to simplify the route to great skin…",
       "match_reason": "Ecommerce — Head | Score 67/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.co.uk/jobs/details/5987005114?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-04"
+      "fetch_date": "2026-12-05"
     },
     {
       "id": "adzuna_5981636367",
@@ -607,32 +687,32 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "86k – 86k",
       "posted_date": "2026-11-28",
-      "posted_display": "6 days ago",
+      "posted_display": "7 days ago",
       "summary": "HEADLINE: Job Title: Head of Product Reporting to: Chief Product & Technology Officer Location: London/Lisbon - Hybrid-Working: 3 days in office, 2 days from home ABOUT THE ROLE: Are you passionate about using data, technology, and payments expertise to drive tangible customer value? We’re looking for an experienced an…",
       "match_reason": "Product — Head | Score 65/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.co.uk/jobs/details/5981636367?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-04"
+      "fetch_date": "2026-12-05"
     },
     {
-      "id": "adzuna_5989421816",
-      "title": "Head of Applications & Product",
-      "company": "AEGIS London",
-      "location": "London, UK",
+      "id": "adzuna_5990922896",
+      "title": "Head of Product Development",
+      "company": "Co-op Insurance",
+      "location": "Manchester, Greater Manchester",
       "location_type": "Hybrid",
       "tier": "tier-2",
       "score": 65,
       "function": "Product",
       "seniority": "Head",
       "language": "English",
-      "salary": "64k – 64k",
-      "posted_date": "2026-12-04",
+      "salary": "93k – 93k",
+      "posted_date": "2026-12-05",
       "posted_display": "Today",
-      "summary": "Time Type: Full time Working Pattern: Hybrid ​ Purpose of the Role AEGIS London are currently seeking an experienced senior Head of Applications and Product to take full accountability for the product delivery model and the management of AEGIS's application estate. This is a senior leadership position within the techno…",
+      "summary": "Description Head of Product Development Up to £93,000 per annum plus great benefits aligned to your home role (Work Level 4) Parental leave cover contract/secondment (April 2027 – May 2028) Manchester city centre (M60 0AG) | hybrid working with 2-3 days a week in the office We’re looking for a Head of Product Developme…",
       "match_reason": "Product — Head | Score 65/100",
       "source": "Adzuna",
-      "link": "https://www.adzuna.co.uk/jobs/details/5989421816?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-04"
+      "link": "https://www.adzuna.co.uk/jobs/details/5990922896?utm_medium=api&utm_source=6b725f98",
+      "fetch_date": "2026-12-05"
     },
     {
       "id": "adzuna_5983933255",
@@ -647,12 +727,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "65k – 70k",
       "posted_date": "2026-12-01",
-      "posted_display": "3 days ago",
+      "posted_display": "4 days ago",
       "summary": "Lead Growth. Win New Business. Shape the Future Location: Woking or Stoke Office with Hybrid Working Contract: Full Time 37.5 hours per week, Permanent Contract Salary: £ 65,000 - £70000 per annum dependent on experience, Plus 10 % annual bonus, and £6000 annual car allowance About the Role We're entering an exciting n…",
       "match_reason": "Growth — Head | Score 65/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.co.uk/jobs/details/5983933255?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-04"
+      "fetch_date": "2026-12-05"
     }
   ]
 };
