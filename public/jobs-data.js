@@ -1,8 +1,8 @@
 window.JOBS_DATA = {
   "metadata": {
-    "last_updated": "2026-12-27T12:48:52.494Z",
-    "today": "2026-12-27",
-    "total_jobs": 34,
+    "last_updated": "2026-12-28T15:48:27.136Z",
+    "today": "2026-12-28",
+    "total_jobs": 31,
     "sources_used": [
       "Adzuna"
     ],
@@ -14,6 +14,26 @@ window.JOBS_DATA = {
     ]
   },
   "jobs": [
+    {
+      "id": "adzuna_6018000380",
+      "title": "Head of Platform (AI first)",
+      "company": "Comarch",
+      "location": "Kraków, małopolskie",
+      "location_type": "On-site",
+      "tier": "tier-2",
+      "score": 83,
+      "function": "Product",
+      "seniority": "Head",
+      "language": "English",
+      "salary": "Not specified",
+      "posted_date": "2026-12-23",
+      "posted_display": "5 days ago",
+      "summary": "Do you want to lead a platform that banks rely on, and modernise it with the help of AI agents? Join the team behind Comarch Wealth Management, a platform that supports banks and asset managers around the world. As Head of Platform, you will own the product standard, architecture and releases, as well as the platform's…",
+      "match_reason": "Product — Head | Score 83/100",
+      "source": "Adzuna",
+      "link": "https://www.adzuna.pl/details/6018000380?utm_medium=api&utm_source=6b725f98",
+      "fetch_date": "2026-12-28"
+    },
     {
       "id": "adzuna_6016007489",
       "title": "Head of PR & Communications",
@@ -27,12 +47,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "Not specified",
       "posted_date": "2026-12-21",
-      "posted_display": "6 days ago",
+      "posted_display": "7 days ago",
       "summary": "Runware runs the AI behind apps used by more than 300 million people . We're building the full stack for running AI: one API to over 400,000 models , serverless inference, GPU compute and our own hardware, all running in our own data centers. We grew from close to zero to around $100M in revenue , backed by a16z, Insig…",
       "match_reason": "Growth — Head | Score 83/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.pl/details/6016007489?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-27"
+      "fetch_date": "2026-12-28"
     },
     {
       "id": "adzuna_6016773099",
@@ -47,15 +67,15 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "Not specified",
       "posted_date": "2026-12-22",
-      "posted_display": "5 days ago",
+      "posted_display": "6 days ago",
       "summary": "Can you turn an ambitious plan into decisions, and decisions into results? Join the team behind Comarch Wealth Management, a platform that supports banks and asset managers around the world. As Head of Business Operations, you will lead our business line's transformation plan, set its operating rhythm and look after it…",
       "match_reason": "Operations — Head | Score 83/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.pl/details/6016773099?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-27"
+      "fetch_date": "2026-12-28"
     },
     {
-      "id": "adzuna_6019315580",
+      "id": "adzuna_6023006444",
       "title": "VP Platform",
       "company": "Harnham - Data & Analytics Recruitment",
       "location": "London, UK",
@@ -66,13 +86,13 @@ window.JOBS_DATA = {
       "seniority": "VP",
       "language": "English",
       "salary": "200k – 220k",
-      "posted_date": "2026-12-24",
-      "posted_display": "3 days ago",
+      "posted_date": "2026-12-27",
+      "posted_display": "1 day ago",
       "summary": "VP Platform London (Remote), must be UK based | Up to £220,000 No sponsorship An exciting opportunity has arisen for a VP Platform to join a well-funded AI technology business undergoing significant growth. This is a newly created leadership position offering full ownership of the next generation of their platform, wit…",
       "match_reason": "Growth — VP | Score 80/100",
       "source": "Adzuna",
-      "link": "https://www.adzuna.co.uk/jobs/land/ad/6019315580?se=unWiy_MB8hG9T98GgRMdPQ&utm_medium=api&utm_source=6b725f98&v=3717B5616FB631FD36684C5ADB5528E8DB03479B",
-      "fetch_date": "2026-12-27"
+      "link": "https://www.adzuna.co.uk/jobs/details/6023006444?utm_medium=api&utm_source=6b725f98",
+      "fetch_date": "2026-12-28"
     },
     {
       "id": "adzuna_6021965265",
@@ -87,12 +107,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "Not specified",
       "posted_date": "2026-12-26",
-      "posted_display": "1 day ago",
+      "posted_display": "2 days ago",
       "summary": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Head of Product – Consumer Mobile Apps (Europe Only - Remote) based in France. As Head of Product, you will lead product strategy, discovery, prioritization, and execution across a growing p…",
       "match_reason": "Product — Head | Score 79/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.fr/details/6021965265?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-27"
+      "fetch_date": "2026-12-28"
     },
     {
       "id": "adzuna_6021380645",
@@ -107,12 +127,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "38k – 38k",
       "posted_date": "2026-12-26",
-      "posted_display": "1 day ago",
+      "posted_display": "3 days ago",
       "summary": "Fully remote position for entrepreneurs to develop their own space tech company with mentorship. What you will do Build and run your own startup in space technology Receive coaching to prepare for funding rounds Iterate product until reaching product-market-fit What they look for Based in Europe or the Americas Willing…",
       "match_reason": "Growth — Head | Score 79/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.co.uk/jobs/details/6021380645?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-27"
+      "fetch_date": "2026-12-28"
     },
     {
       "id": "adzuna_6020421674",
@@ -127,12 +147,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "96k – 96k",
       "posted_date": "2026-12-25",
-      "posted_display": "2 days ago",
+      "posted_display": "3 days ago",
       "summary": "About Us Otera builds Reliable Intelligence, AI that gives the same decision every time the same case comes in. It turns the written policy, procedure or contract behind a process into decision logic, so each outcome can be traced to the rule and clause that produced it. Automation builders reach Otera from the coding …",
       "match_reason": "Revenue — Director | Score 78/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.co.uk/jobs/details/6020421674?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-27"
+      "fetch_date": "2026-12-28"
     },
     {
       "id": "adzuna_6010011673",
@@ -147,12 +167,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "Not specified",
       "posted_date": "2026-12-18",
-      "posted_display": "9 days ago",
+      "posted_display": "10 days ago",
       "summary": "About Tripadvisor The Tripadvisor Group connects people to experiences worth sharing, and aims to be the world’s most trusted source for travel and experiences. We leverage our brands, technology, and capabilities to connect our global audience with partners through rich content, travel guidance, and two-sided marketpl…",
       "match_reason": "Product — Director | Score 78/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.pl/details/6010011673?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-27"
+      "fetch_date": "2026-12-28"
     },
     {
       "id": "adzuna_6021366891",
@@ -167,32 +187,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "70k – 70k",
       "posted_date": "2026-12-26",
-      "posted_display": "1 day ago",
-      "summary": "SEO Leadership | Technical SEO | GEO & AEO | AI Search | Commercial Growth | Future Head of SEO Build the SEO department you've always wanted to run. You know how SEO should be done. You've probably said so in meetings, more than once. Now imagine the team, the standards and the strategy were yours to shape, and you sh…",
-      "match_reason": "Growth — Director | Score 78/100",
-      "source": "Adzuna",
-      "link": "https://www.adzuna.co.uk/jobs/details/6021366891?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-27"
-    },
-    {
-      "id": "adzuna_6019999151",
-      "title": "SEO Account Director - Ready to do it your way? Hybrid",
-      "company": "Recruitment Revolution",
-      "location": "North London, London",
-      "location_type": "Hybrid",
-      "tier": "tier-2",
-      "score": 78,
-      "function": "Growth",
-      "seniority": "Director",
-      "language": "English",
-      "salary": "70k – 70k",
-      "posted_date": "2026-12-24",
       "posted_display": "3 days ago",
       "summary": "SEO Leadership | Technical SEO | GEO & AEO | AI Search | Commercial Growth | Future Head of SEO Build the SEO department you've always wanted to run. You know how SEO should be done. You've probably said so in meetings, more than once. Now imagine the team, the standards and the strategy were yours to shape, and you sh…",
       "match_reason": "Growth — Director | Score 78/100",
       "source": "Adzuna",
-      "link": "https://www.adzuna.co.uk/jobs/details/6019999151?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-27"
+      "link": "https://www.adzuna.co.uk/jobs/details/6021366891?utm_medium=api&utm_source=6b725f98",
+      "fetch_date": "2026-12-28"
     },
     {
       "id": "adzuna_6019999150",
@@ -207,12 +207,32 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "70k – 70k",
       "posted_date": "2026-12-24",
-      "posted_display": "3 days ago",
+      "posted_display": "4 days ago",
       "summary": "SEO Leadership | Technical SEO | GEO & AEO | AI Search | Commercial Growth | Future Head of SEO Build the SEO department you've always wanted to run. You know how SEO should be done. You've probably said so in meetings, more than once. Now imagine the team, the standards and the strategy were yours to shape, and you sh…",
       "match_reason": "Growth — Director | Score 78/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.co.uk/jobs/details/6019999150?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-27"
+      "fetch_date": "2026-12-28"
+    },
+    {
+      "id": "adzuna_6019999151",
+      "title": "SEO Account Director - Ready to do it your way? Hybrid",
+      "company": "Recruitment Revolution",
+      "location": "North London, London",
+      "location_type": "Hybrid",
+      "tier": "tier-2",
+      "score": 78,
+      "function": "Growth",
+      "seniority": "Director",
+      "language": "English",
+      "salary": "70k – 70k",
+      "posted_date": "2026-12-24",
+      "posted_display": "4 days ago",
+      "summary": "SEO Leadership | Technical SEO | GEO & AEO | AI Search | Commercial Growth | Future Head of SEO Build the SEO department you've always wanted to run. You know how SEO should be done. You've probably said so in meetings, more than once. Now imagine the team, the standards and the strategy were yours to shape, and you sh…",
+      "match_reason": "Growth — Director | Score 78/100",
+      "source": "Adzuna",
+      "link": "https://www.adzuna.co.uk/jobs/details/6019999151?utm_medium=api&utm_source=6b725f98",
+      "fetch_date": "2026-12-28"
     },
     {
       "id": "adzuna_6019895825",
@@ -227,12 +247,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "55k – 70k",
       "posted_date": "2026-12-24",
-      "posted_display": "3 days ago",
+      "posted_display": "4 days ago",
       "summary": "SEO Leadership | Technical SEO | GEO & AEO | AI Search | Commercial Growth | Future Head of SEO Build the SEO department you've always wanted to run. You know how SEO should be done. You've probably said so in meetings, more than once. Now imagine the team, the standards and the strategy were yours to shape, and you sh…",
       "match_reason": "Growth — Director | Score 78/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.co.uk/jobs/details/6019895825?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-27"
+      "fetch_date": "2026-12-28"
     },
     {
       "id": "adzuna_6019813591",
@@ -247,12 +267,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "55k – 70k",
       "posted_date": "2026-12-24",
-      "posted_display": "3 days ago",
+      "posted_display": "4 days ago",
       "summary": "SEO Leadership | Technical SEO | GEO & AEO | AI Search | Commercial Growth | Future Head of SEO Build the SEO department you've always wanted to run. You know how SEO should be done. You've probably said so in meetings, more than once. Now imagine the team, the standards and the strategy were yours to shape, and you sh…",
       "match_reason": "Growth — Director | Score 78/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.co.uk/jobs/details/6019813591?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-27"
+      "fetch_date": "2026-12-28"
     },
     {
       "id": "adzuna_6019707528",
@@ -267,12 +287,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "71k – 71k",
       "posted_date": "2026-12-24",
-      "posted_display": "3 days ago",
+      "posted_display": "4 days ago",
       "summary": "THE OPPORTUNITY Role: Head of Growth, Curate Group Reports to : Managing Director, Curate Group Location: London, hybrid (3:2) Curate Group creates live experiences that people travel for, talk about and come back to. We're a ticket-led, digital-first business operating across the UK, Europe and North America, with amb…",
       "match_reason": "Growth — Head | Score 77/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.co.uk/jobs/details/6019707528?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-27"
+      "fetch_date": "2026-12-28"
     },
     {
       "id": "adzuna_6020660321",
@@ -287,12 +307,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "400k – 400k",
       "posted_date": "2026-12-25",
-      "posted_display": "2 days ago",
+      "posted_display": "3 days ago",
       "summary": "Title: Sales Director Location: Remote in the UK or Ireland (London, Manchester, or Dublin preferred) Overview: Seel is an AI-powered platform that helps global brands and marketplaces transform post-purchase risks into growth opportunities through our compliance-first solutions. Seel is trusted by thousands of online …",
       "match_reason": "Revenue — Director | Score 75/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.co.uk/jobs/details/6020660321?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-27"
+      "fetch_date": "2026-12-28"
     },
     {
       "id": "adzuna_6017427795",
@@ -307,12 +327,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "130k – 130k",
       "posted_date": "2026-12-22",
-      "posted_display": "5 days ago",
+      "posted_display": "6 days ago",
       "summary": "Head of Ecommerce Merchandising 12-month Fixed-Term Contract | UK | Hybrid I'm working with a well-established, high-growth consumer retail business looking to appoint an experienced Head of Ecommerce Merchandising on a 12-month fixed-term basis. This is a senior leadership opportunity for someone who understands how t…",
       "match_reason": "Ecommerce — Head | Score 75/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.co.uk/jobs/details/6017427795?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-27"
+      "fetch_date": "2026-12-28"
     },
     {
       "id": "adzuna_6017846002",
@@ -327,32 +347,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "Not specified",
       "posted_date": "2026-12-23",
-      "posted_display": "4 days ago",
+      "posted_display": "5 days ago",
       "summary": "MailerLite is one of the fastest-growing email marketing platforms, helping more than 1 million businesses around the world stay in touch with their customers. We're passionate about building great products that make communication easier for businesses of all sizes. We also launched MailerSend to bring the same great e…",
       "match_reason": "Product — Head | Score 73/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.pl/details/6017846002?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-27"
-    },
-    {
-      "id": "adzuna_6019968315",
-      "title": "Director of HR Services",
-      "company": "Annapurna HR Ltd",
-      "location": "The City, Central London",
-      "location_type": "Remote",
-      "tier": "tier-3",
-      "score": 73,
-      "function": "Operations",
-      "seniority": "Director",
-      "language": "English",
-      "salary": "Up to 120k",
-      "posted_date": "2026-12-24",
-      "posted_display": "3 days ago",
-      "summary": "Director of HR Services Our client, a growing UK software business, is looking for a senior HR operations leader to bring structure and consistency to its people function. The client's name will be shared with candidates later in the process. At a glance Details Reports to Chief People Officer Contract Permanent Salary…",
-      "match_reason": "Operations — Director | Score 73/100",
-      "source": "Adzuna",
-      "link": "https://www.adzuna.co.uk/jobs/details/6019968315?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-27"
+      "fetch_date": "2026-12-28"
     },
     {
       "id": "adzuna_6021940027",
@@ -367,12 +367,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "64k – 64k",
       "posted_date": "2026-12-26",
-      "posted_display": "1 day ago",
+      "posted_display": "2 days ago",
       "summary": "Remote position reporting to VP of Customer Success with direct visibility to Chief Customer Officer. What you will do Own and manage long-term executive relationships across clinical, operational, and commercial stakeholders. Is a strategic partner to understand client goals and align solution roadmap. Conduct high-le…",
       "match_reason": "CRM — Director | Score 73/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.co.uk/jobs/details/6021940027?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-27"
+      "fetch_date": "2026-12-28"
     },
     {
       "id": "adzuna_6020425325",
@@ -387,12 +387,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "46k – 46k",
       "posted_date": "2026-12-25",
-      "posted_display": "2 days ago",
+      "posted_display": "3 days ago",
       "summary": "VP Product Location: Manchester, London or Chicago Working pattern: Hybrid - regular time in the office and with the team, and we'll talk through what that looks like for wherever you're based Reporting to: Ben, our Co-Founder and CTO, and the wider leadership team Why join Housr? We're building Housr to make life easi…",
       "match_reason": "Product — VP | Score 72/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.co.uk/jobs/details/6020425325?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-27"
+      "fetch_date": "2026-12-28"
     },
     {
       "id": "adzuna_6021898380",
@@ -407,52 +407,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "66k – 66k",
       "posted_date": "2026-12-26",
-      "posted_display": "1 day ago",
+      "posted_display": "2 days ago",
       "summary": "About APPLY APPLY is a hybrid-friendly workplace with remote options. The preferred candidate should be based in or within commuting distance of Greater London, United Kingdom, and work hours aligned with the UK time zone. The Role As Director of Growth, you will drive business development and revenue growth for APPLY.…",
       "match_reason": "Growth — Director | Score 72/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.co.uk/jobs/details/6021898380?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-27"
-    },
-    {
-      "id": "adzuna_6010809117",
-      "title": "Director, Product Adoption Programs (UK Remote)",
-      "company": "Turnitin, LLC",
-      "location": "Leeds, West Yorkshire",
-      "location_type": "Remote",
-      "tier": "tier-2",
-      "score": 70,
-      "function": "Marketing",
-      "seniority": "Director",
-      "language": "English",
-      "salary": "81k – 81k",
-      "posted_date": "2026-12-19",
-      "posted_display": "8 days ago",
-      "summary": "Job Description The Director of Adoption Programs is a strategic leader responsible for defining, building, and scaling high-impact global adoption and retention initiatives across our full product suite. Reporting to the Senior Director/VP of Adoption Marketing, this leader sits at the intersection of Product Marketin…",
-      "match_reason": "Marketing — Director | Score 70/100",
-      "source": "Adzuna",
-      "link": "https://www.adzuna.co.uk/jobs/details/6010809117?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-27"
-    },
-    {
-      "id": "adzuna_6010809071",
-      "title": "Director, Product Adoption Programs (UK Remote)",
-      "company": "Turnitin, LLC",
-      "location": "Birmingham, West Midlands",
-      "location_type": "Remote",
-      "tier": "tier-2",
-      "score": 70,
-      "function": "Marketing",
-      "seniority": "Director",
-      "language": "English",
-      "salary": "83k – 83k",
-      "posted_date": "2026-12-19",
-      "posted_display": "8 days ago",
-      "summary": "Job Description The Director of Adoption Programs is a strategic leader responsible for defining, building, and scaling high-impact global adoption and retention initiatives across our full product suite. Reporting to the Senior Director/VP of Adoption Marketing, this leader sits at the intersection of Product Marketin…",
-      "match_reason": "Marketing — Director | Score 70/100",
-      "source": "Adzuna",
-      "link": "https://www.adzuna.co.uk/jobs/details/6010809071?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-27"
+      "fetch_date": "2026-12-28"
     },
     {
       "id": "adzuna_6019700257",
@@ -467,12 +427,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "102k – 102k",
       "posted_date": "2026-12-24",
-      "posted_display": "3 days ago",
+      "posted_display": "4 days ago",
       "summary": "Department: GSMA Event & Services Team: Sales Location: London (Hybrid 2-3 days in the office) Position type: Permanent What the hiring manager says This is a fantastic opportunity to lead the commercial engine of an industry-leading market research business, bring to bear deep industry experience and strategic judgeme…",
       "match_reason": "Revenue — Director | Score 68/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.co.uk/jobs/details/6019700257?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-27"
+      "fetch_date": "2026-12-28"
     },
     {
       "id": "adzuna_6018529017",
@@ -487,32 +447,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "225k – 245k",
       "posted_date": "2026-12-23",
-      "posted_display": "4 days ago",
+      "posted_display": "5 days ago",
       "summary": "Remote position in the US leading a small commercial systems and reporting team. What you will do Establish commercial planning models and operating cadence Develop reliable reporting and processes for commercial activities Set priorities and clarify ownership across commercial functions Build capability needed to supp…",
       "match_reason": "Revenue — VP | Score 67/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.co.uk/jobs/details/6018529017?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-27"
-    },
-    {
-      "id": "adzuna_6019528680",
-      "title": "Head of Customer Success",
-      "company": "The Electric Car Scheme",
-      "location": "London, UK",
-      "location_type": "Hybrid",
-      "tier": "tier-2",
-      "score": 65,
-      "function": "Revenue",
-      "seniority": "Head",
-      "language": "English",
-      "salary": "74k – 74k",
-      "posted_date": "2026-12-24",
-      "posted_display": "3 days ago",
-      "summary": "Head of Customer Success Hayes, London - Hybrid We're looking for a Head of Customer Success to lead the next phase of growth across our existing employer base at The Electric Car Scheme. We work with thousands of employers and their employees to offer cheaper electric cars and other sustainable benefits. One of our bi…",
-      "match_reason": "Revenue — Head | Score 65/100",
-      "source": "Adzuna",
-      "link": "https://www.adzuna.co.uk/jobs/details/6019528680?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-27"
+      "fetch_date": "2026-12-28"
     },
     {
       "id": "adzuna_6020425329",
@@ -527,12 +467,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "54k – 54k",
       "posted_date": "2026-12-25",
-      "posted_display": "2 days ago",
+      "posted_display": "3 days ago",
       "summary": "We’re looking for a Head of Customer Success to lead our customer success team and own the full customer journey, from onboarding through to renewal and expansion. What we’re offering (we know, everyone jumps to this section first!) Salary of £75,000-£95,000 plus 20% OTE Share options so you benefit from our success 28…",
       "match_reason": "Product — Head | Score 65/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.co.uk/jobs/details/6020425329?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-27"
+      "fetch_date": "2026-12-28"
     },
     {
       "id": "adzuna_6022102187",
@@ -547,12 +487,32 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "182k – 208k",
       "posted_date": "2026-12-26",
-      "posted_display": "1 day ago",
+      "posted_display": "2 days ago",
       "summary": "Head of Procurement – Technology & Products Procurement, Procurement Leadership, Head of Procurement, Public Procurement, PCR15, PA23, Procurement Act 2023, Technology, Products, Hardware, IAM, Cost Saving, Cost Optimisation 3 Months initial Contract £700 - £800 per day (depending on experience) London based – Hybrid w…",
       "match_reason": "Product — Head | Score 65/100",
       "source": "Adzuna",
-      "link": "https://www.adzuna.co.uk/jobs/land/ad/6022102187?se=8JNFyvMB8hGZYdK6z4Ms1g&utm_medium=api&utm_source=6b725f98&v=7DC4908DCD3F7C1EA456DACACEDF5D354DE283B7",
-      "fetch_date": "2026-12-27"
+      "link": "https://www.adzuna.co.uk/jobs/details/6022102187?utm_medium=api&utm_source=6b725f98",
+      "fetch_date": "2026-12-28"
+    },
+    {
+      "id": "adzuna_6023438215",
+      "title": "Head of New Business",
+      "company": "Acosta Europe",
+      "location": "Woking, Surrey",
+      "location_type": "Hybrid",
+      "tier": "tier-2",
+      "score": 65,
+      "function": "Growth",
+      "seniority": "Head",
+      "language": "English",
+      "salary": "65k – 70k",
+      "posted_date": "2026-12-28",
+      "posted_display": "Today",
+      "summary": "Lead Growth. Win New Business. Shape the Future Location: Woking or Stoke Office with Hybrid Working Contract: Full Time 37.5 hours per week, Permanent Contract Salary: £ 65,000 - £70000 per annum dependent on experience, Plus 10 % annual bonus, and £6000 annual car allowance About the Role We're entering an exciting n…",
+      "match_reason": "Growth — Head | Score 65/100",
+      "source": "Adzuna",
+      "link": "https://www.adzuna.co.uk/jobs/details/6023438215?utm_medium=api&utm_source=6b725f98",
+      "fetch_date": "2026-12-28"
     },
     {
       "id": "adzuna_6022028614",
@@ -567,32 +527,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "Up to 0k",
       "posted_date": "2026-12-26",
-      "posted_display": "1 day ago",
+      "posted_display": "2 days ago",
       "summary": "Applications must be submitted by; 18-12-2026 Title: Head of Quantum Computing Band: UKRI Band G (UKRI Ts & Cs) Salary: £70,752 gross per annum Reports to: Deputy Director of Quantum Location: UKRI sites: Swindon, London, Harwell, Daresbury, Keyworth, Cambridge, Edinburgh Contract: Fixed Term (23 Months) Closing Date: …",
       "match_reason": "Growth — Head | Score 65/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.co.uk/jobs/details/6022028614?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-27"
-    },
-    {
-      "id": "adzuna_6019949615",
-      "title": "Head of IT",
-      "company": "SRT Marine Systems PLC",
-      "location": "Haydon, Radstock",
-      "location_type": "Hybrid",
-      "tier": "tier-2",
-      "score": 65,
-      "function": "Operations",
-      "seniority": "Head",
-      "language": "English",
-      "salary": "60k – 95k",
-      "posted_date": "2026-12-24",
-      "posted_display": "3 days ago",
-      "summary": "Salary: £60,000 - 95,000 per year Requirements: Substantial experience leading an internal IT function in a growing organisation of similar or larger size, ideally in engineering, technology or manufacturing Strong working knowledge of Microsoft 365, Entra ID, Intune, Defender and Conditional Access, plus Mac managemen…",
-      "match_reason": "Operations — Head | Score 65/100",
-      "source": "Adzuna",
-      "link": "https://www.adzuna.co.uk/jobs/details/6019949615?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-27"
+      "fetch_date": "2026-12-28"
     },
     {
       "id": "adzuna_6016097235",
@@ -607,12 +547,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "90k – 115k",
       "posted_date": "2026-12-21",
-      "posted_display": "6 days ago",
+      "posted_display": "7 days ago",
       "summary": "Head of Buying & Merchandising Founder-led ecommerce lifestyle brand | London | Hybrid Working 3/2 | Real Scale | Superb Industry The Opportunity: A fast-growing, product-led ecommerce brand is hiring a senior commercial leader into a newly created role. You'll work directly with the founders and help shape the next st…",
       "match_reason": "Ecommerce — Head | Score 65/100",
       "source": "Adzuna",
-      "link": "https://www.adzuna.co.uk/jobs/land/ad/6016097235?se=-oMA2fMB8hG9T98GgRMdPQ&utm_medium=api&utm_source=6b725f98&v=6B214AF6BF0BD71DEA024870C35F1003963F2E1F",
-      "fetch_date": "2026-12-27"
+      "link": "https://www.adzuna.co.uk/jobs/details/6016097235?utm_medium=api&utm_source=6b725f98",
+      "fetch_date": "2026-12-28"
     },
     {
       "id": "adzuna_6017735787",
@@ -627,12 +567,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "56k – 56k",
       "posted_date": "2026-12-23",
-      "posted_display": "4 days ago",
+      "posted_display": "6 days ago",
       "summary": "Fully remote position reporting to the Chief Revenue Officer, managing a Renewals Manager and building processes for predictable recurring revenue. What you will do Manage and develop the Renewals Manager with clear goals and performance expectations. Build practical training programs covering solutions, negotiation, a…",
       "match_reason": "Revenue — Director | Score 63/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.co.uk/jobs/details/6017735787?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-27"
+      "fetch_date": "2026-12-28"
     },
     {
       "id": "adzuna_6021939882",
@@ -647,12 +587,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "53k – 53k",
       "posted_date": "2026-12-26",
-      "posted_display": "1 day ago",
+      "posted_display": "2 days ago",
       "summary": "Remote role based in the US, providing therapeutic expertise in project delivery execution. What you will do Accountable for strategic portfolio management within a Therapeutic Unit. Provides therapeutic expertise in project delivery execution. Works with Therapeutic Unit Head in business growth strategies. What they l…",
       "match_reason": "Growth — Director | Score 63/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.co.uk/jobs/details/6021939882?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-27"
+      "fetch_date": "2026-12-28"
     },
     {
       "id": "adzuna_6011338277",
@@ -667,12 +607,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "60k – 60k",
       "posted_date": "2026-12-19",
-      "posted_display": "8 days ago",
+      "posted_display": "9 days ago",
       "summary": "Remote position reporting to CMO. Build and lead a team to drive conversion and retention through multi-channel communication. What you will do Own end-to-end execution of lifecycle programs across multiple channels Translate business strategies into indication-specific lifecycle roadmaps Build and optimize automated j…",
       "match_reason": "CRM — Director | Score 63/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.co.uk/jobs/details/6011338277?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-27"
+      "fetch_date": "2026-12-28"
     },
     {
       "id": "adzuna_6020366792",
@@ -687,12 +627,12 @@ window.JOBS_DATA = {
       "language": "English",
       "salary": "65k – 65k",
       "posted_date": "2026-12-25",
-      "posted_display": "2 days ago",
+      "posted_display": "3 days ago",
       "summary": "Job Reference: J-30638 Location: United Kingdom Work Arrangement: Remote Employment Type: To be confirmed Openings: 1 Visa Support: No visa sponsorship About the Role We are seeking a Head of Growth to lead the organisation's growth strategy, customer acquisition initiatives and revenue expansion. The successful candid…",
       "match_reason": "Growth — Head | Score 60/100",
       "source": "Adzuna",
       "link": "https://www.adzuna.co.uk/jobs/details/6020366792?utm_medium=api&utm_source=6b725f98",
-      "fetch_date": "2026-12-27"
+      "fetch_date": "2026-12-28"
     }
   ]
 };
